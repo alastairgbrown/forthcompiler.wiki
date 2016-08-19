@@ -1,6 +1,6 @@
 * make org work
 * ! is /stw /pop /pop
-* [ ] bug
+* [ x x x ] bug
 * optimization 
 
 Welcome to the forthcompiler wiki!
