@@ -1,3 +1,8 @@
+* make org work
+* ! is /stw /pop /pop
+* [ ] bug
+* optimization 
+
 Welcome to the forthcompiler wiki!
 
 Optimisation  | Inefficient code | efficient code  | Comments
